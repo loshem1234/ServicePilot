@@ -39,7 +39,7 @@ export default function HeroSection() {
 
         {/* Main headline */}
         <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold text-white leading-tight mb-5 max-w-4xl mx-auto">
-          AI-powered local service{" "}
+          Smarter local service{" "}
           <span className="text-gradient">matching</span>,<br className="hidden sm:block" />{" "}
           from request to booked work.
         </h1>

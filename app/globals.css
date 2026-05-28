@@ -116,7 +116,7 @@ input, textarea, select {
   font-family: inherit;
 }
 
-/* Prevent floating CTA from overlapping footer */
+/* Prevent floating buttons from overlapping footer */
 .floating-cta-spacer {
   height: 80px;
 }

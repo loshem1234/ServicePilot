@@ -3,11 +3,12 @@ import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import FloatingCTA from "@/components/FloatingCTA";
+import ChatWidget from "@/components/ChatWidget";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://servicepilot.app"),
   title: {
-    default: "ServicePilot | AI-Powered Local Service Matching",
+    default: "ServicePilot | Local Service Matching",
     template: "%s | ServicePilot",
   },
   description:
@@ -26,13 +27,13 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     siteName: "ServicePilot",
-    title: "ServicePilot | AI-Powered Local Service Matching",
+    title: "ServicePilot | Local Service Matching",
     description:
       "The smarter way to request, qualify, and coordinate local home services. Starting in the Dayton region.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "ServicePilot | AI-Powered Local Service Matching",
+    title: "ServicePilot | Local Service Matching",
     description:
       "Tell us what you need. ServicePilot qualifies the request. The right provider follows up.",
   },
@@ -55,6 +56,7 @@ export default function RootLayout({
         <div className="floating-cta-spacer" />
         <Footer />
         <FloatingCTA />
+        <ChatWidget />
       </body>
     </html>
   );

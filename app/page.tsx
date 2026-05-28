@@ -28,7 +28,7 @@ import ProviderSection from "@/components/ProviderSection";
 import CTAButton from "@/components/CTAButton";
 
 export const metadata: Metadata = {
-  title: "ServicePilot | AI-Powered Local Service Matching",
+  title: "ServicePilot | Local Service Matching",
   description:
     "Tell us what you need. ServicePilot qualifies the request. The right local provider follows up. Home repair, remodeling, rental turnovers, cleaning, and more.",
 };

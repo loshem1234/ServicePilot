@@ -1,6 +1,6 @@
 # ServicePilot
 
-**AI-powered local service matching — from request to booked work.**
+**Smarter local service matching — from request to booked work.**
 
 ServicePilot is a production-ready Next.js website for a local home services platform. It helps homeowners and property managers describe a repair, renovation, cleaning, turnover, or home-service need, then qualifies and routes the request to the right local service provider.
 

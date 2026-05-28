@@ -38,7 +38,7 @@ export default function Footer() {
               </span>
             </Link>
             <p className="text-sm leading-relaxed mb-5 max-w-xs">
-              AI-powered local service matching. Tell us what you need — we qualify the request and route it to the right provider.
+              Smarter local service matching. Tell us what you need — we qualify the request and route it to the right provider.
             </p>
             <div className="space-y-2 text-sm">
               <div className="flex items-center gap-2">
